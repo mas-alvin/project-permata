@@ -10,16 +10,16 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-primary bg-primary">
         <div class="container">
-            <a class="navbar-brand" href="index.html">📰 Portal Berita</a>
+            <a class="navbar-brand" href="index.php">📰 Portal Berita</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=teknologi">Teknologi</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=bisnis">Bisnis</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=hoby">hoby</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="index.php">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php">Teknologi</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php">Bisnis</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php?">hoby</a></li>
                 </ul>
             </div>
         </div>
@@ -30,7 +30,7 @@
         <div class="row">
 
             <div class="col-md-12 col-lg-12">
-                <a href="index.html" class="btn btn-secondary mb-4">&larr; Kembali ke Beranda</a>
+                <a href="index.php" class="btn btn-secondary mb-4">&larr; Kembali ke Beranda</a>
                 <h1 id="judul" class="mb-3">Judul Berita</h1>
                 <div class="text-muted mb-4">
                     <small>Oleh <strong>Admin</strong> | <span id="tanggal">Tanggal</span></small>
@@ -67,9 +67,9 @@
                     </div>
                     <div class="card-body p-0">
                         <div class="list-group list-group-flush">
-                            <a href="berita.html?id=1" class="list-group-item list-group-item-action">Teknologi AI Berkembang Pesat</a>
-                            <a href="berita.html?id=2" class="list-group-item list-group-item-action">Ekonomi Indonesia Tumbuh</a>
-                            <a href="berita.html?id=3" class="list-group-item list-group-item-action">Olahraga: Piala Dunia 2026</a>
+                            <a href="berita.php" class="list-group-item list-group-item-action">Teknologi AI Berkembang Pesat</a>
+                            <a href="berita.php" class="list-group-item list-group-item-action">Ekonomi Indonesia Tumbuh</a>
+                            <a href="berita.php" class="list-group-item list-group-item-action">Olahraga: Piala Dunia 2026</a>
                         </div>
                     </div>
                 </div>
@@ -95,10 +95,10 @@
                 <div class="col-md-4 mb-3">
                     <h5>Menu</h5>
                     <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-white text-decoration-none">Beranda</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=teknologi">Teknologi</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=bisnis">Bisnis</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=hoby">hoby</a></li>
+                        <li><a href="index.php" class="text-white text-decoration-none">Beranda</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=teknologi">Teknologi</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=bisnis">Bisnis</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=hoby">hoby</a></li>
                     </ul>
                 </div>
 
@@ -124,7 +124,7 @@
 
 
     <script src="admin/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
-    <script>
+    <!-- <script>
         // Data berita sederhana
         const beritaData = {
             1: {
@@ -166,6 +166,6 @@
             document.getElementById('isi').innerHTML = berita.isi;
             document.title = berita.judul + " - Portal Berita";
         }
-    </script>
+    </script> -->
 </body>
 </html>

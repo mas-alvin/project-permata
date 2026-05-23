@@ -12,7 +12,7 @@
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary bg-gradient shadow-sm sticky-top">
       <div class="container">
-        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.php">
           <iconify-icon icon="mdi:newspaper" width="24" height="24"></iconify-icon>
           Portal Berita
         </a>
@@ -30,17 +30,17 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
             <li class="nav-item">
-              <a class="nav-link px-3 rounded-pill" href="../index.html">
+              <a class="nav-link px-3 rounded-pill" href="../index.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:view-dashboard" width="20" height="20"></iconify-icon> Dashboard</span>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link px-3 rounded-pill" href="berita.html">
+              <a class="nav-link px-3 rounded-pill" href="berita.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:newspaper-variant-outline" width="20" height="20"></iconify-icon> Berita</span>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link px-3 rounded-pill" href="../kategori/kategori.html">
+              <a class="nav-link px-3 rounded-pill" href="../kategori/kategori.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:shape" width="20" height="20"></iconify-icon> Kategori</span>
               </a>
             </li>
@@ -56,8 +56,8 @@
           <!-- Breadcrumb -->
           <nav aria-label="breadcrumb" class="mb-4">
             <ol class="breadcrumb bg-white px-4 py-2 rounded-pill shadow-sm d-inline-flex">
-              <li class="breadcrumb-item"><a href="../index.html" class="text-decoration-none d-flex align-items-center gap-1"><iconify-icon icon="mdi:home"></iconify-icon> Home</a></li>
-              <li class="breadcrumb-item"><a href="berita.html" class="text-decoration-none">Berita</a></li>
+              <li class="breadcrumb-item"><a href="../index.php" class="text-decoration-none d-flex align-items-center gap-1"><iconify-icon icon="mdi:home"></iconify-icon> Home</a></li>
+              <li class="breadcrumb-item"><a href="berita.php" class="text-decoration-none">Berita</a></li>
               <li class="breadcrumb-item active" aria-current="page">Detail</li>
             </ol>
           </nav>

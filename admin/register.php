@@ -47,7 +47,7 @@
             >Ingat saya</label
           >
         </div>
-        <p>Sudah punya akun? <a href="login.html">Masuk</a></p>
+        <p>Sudah punya akun? <a href="login.php">Masuk</a></p>
         <button type="submit" class="btn btn-primary w-100">Login</button>
       </form>
     </div>

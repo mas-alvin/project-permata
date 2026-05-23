@@ -12,7 +12,7 @@
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary bg-gradient shadow-sm sticky-top">
       <div class="container">
-        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.php">
           <iconify-icon icon="mdi:newspaper" width="24" height="24"></iconify-icon>
           Portal Berita
         </a>
@@ -30,17 +30,17 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
             <li class="nav-item">
-              <a class="nav-link px-3 rounded-pill" href="../index.html">
+              <a class="nav-link px-3 rounded-pill" href="../index.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:view-dashboard" width="20" height="20"></iconify-icon> Dashboard</span>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active px-3 rounded-pill bg-white bg-opacity-25" aria-current="page" href="berita.html">
+              <a class="nav-link active px-3 rounded-pill bg-white bg-opacity-25" aria-current="page" href="berita.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:newspaper-variant-outline" width="20" height="20"></iconify-icon> Berita</span>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link px-3 rounded-pill" href="../kategori/kategori.html">
+              <a class="nav-link px-3 rounded-pill" href="../kategori/kategori.php">
                 <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:shape" width="20" height="20"></iconify-icon> Kategori</span>
               </a>
             </li>
@@ -56,7 +56,7 @@
           <h2 class="fw-bold text-secondary m-0">Manajemen Berita</h2>
           <p class="text-muted mb-0">Kelola data berita portal Anda di sini.</p>
         </div>
-        <a href="tambah-berita.html" class="btn btn-primary shadow-sm rounded-pill d-flex align-items-center gap-2 fw-medium">
+        <a href="tambah-berita.php" class="btn btn-primary shadow-sm rounded-pill d-flex align-items-center gap-2 fw-medium">
           <iconify-icon icon="mdi:plus" width="20" height="20"></iconify-icon> Tambah Berita
         </a>
       </div>
@@ -83,7 +83,7 @@
                   <td class="py-3 text-muted">15 Mei 2026</td>
                   <td class="py-3"><span class="badge bg-success rounded-pill">Published</span></td>
                   <td class="pe-4 py-3 text-end">
-                    <a href="edit-berita.html" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
+                    <a href="edit-berita.php" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
                       <iconify-icon icon="mdi:pencil" width="18" height="18"></iconify-icon>
                     </a>
                     <button class="btn btn-sm btn-outline-danger rounded-pill d-inline-flex align-items-center" title="Hapus">
@@ -98,7 +98,7 @@
                   <td class="py-3 text-muted">14 Mei 2026</td>
                   <td class="py-3"><span class="badge bg-secondary rounded-pill">Draft</span></td>
                   <td class="pe-4 py-3 text-end">
-                    <a href="edit-berita.html" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
+                    <a href="edit-berita.php" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
                       <iconify-icon icon="mdi:pencil" width="18" height="18"></iconify-icon>
                     </a>
                     <button class="btn btn-sm btn-outline-danger rounded-pill d-inline-flex align-items-center" title="Hapus">
@@ -113,7 +113,7 @@
                   <td class="py-3 text-muted">12 Mei 2026</td>
                   <td class="py-3"><span class="badge bg-success rounded-pill">Published</span></td>
                   <td class="pe-4 py-3 text-end">
-                    <a href="edit-berita.html" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
+                    <a href="edit-berita.php" class="btn btn-sm btn-outline-warning rounded-pill d-inline-flex align-items-center me-1" title="Edit">
                       <iconify-icon icon="mdi:pencil" width="18" height="18"></iconify-icon>
                     </a>
                     <button class="btn btn-sm btn-outline-danger rounded-pill d-inline-flex align-items-center" title="Hapus">

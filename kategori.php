@@ -10,16 +10,16 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-primary bg-primary">
         <div class="container">
-            <a class="navbar-brand text-white" href="index.html">📰 Portal Berita</a>
+            <a class="navbar-brand text-white" href="index.php">📰 Portal Berita</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=teknologi">Teknologi</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=bisnis">Bisnis</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="kategori.html?kategori=hoby">hoby</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="index.php">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php?kategori=teknologi">Teknologi</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php?kategori=bisnis">Bisnis</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="kategori.php?kategori=hoby">hoby</a></li>
                 </ul>
             </div>
         </div>
@@ -39,7 +39,7 @@
                         <small class="text-muted">12 Januari 2024</small>
                     </div>
                     <div class="card-footer bg-white border-top-0">
-                        <a href="berita.html?id=1" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                        <a href="berita.php?id=1" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                     </div>
                 </div>
             </div>
@@ -55,7 +55,7 @@
                                 <small class="text-muted">10 Januari 2024</small>
                             </div>
                             <div class="card-footer bg-white border-top-0">
-                                <a href="berita.html?id=2" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                                <a href="berita.php?id=2" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                             </div>
                         </div>
                     </div>
@@ -70,7 +70,7 @@
                                 <small class="text-muted">8 Januari 2024</small>
                             </div>
                             <div class="card-footer bg-white border-top-0">
-                                <a href="berita.html?id=3" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                                <a href="berita.php?id=3" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                             </div>
                         </div>
                     </div>
@@ -95,7 +95,7 @@
                         <small class="text-muted">12 Januari 2024</small>
                     </div>
                     <div class="card-footer bg-white border-top-0">
-                        <a href="berita.html?id=1" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                        <a href="berita.php?id=1" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                     </div>
                 </div>
             </div>
@@ -110,7 +110,7 @@
                         <small class="text-muted">10 Januari 2024</small>
                     </div>
                     <div class="card-footer bg-white border-top-0">
-                        <a href="berita.html?id=2" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                        <a href="berita.php?id=2" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                     </div>
                 </div>
             </div>
@@ -125,7 +125,7 @@
                         <small class="text-muted">8 Januari 2024</small>
                     </div>
                     <div class="card-footer bg-white border-top-0">
-                        <a href="berita.html?id=3" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
+                        <a href="berita.php?id=3" class="btn btn-primary btn-sm">Baca Selengkapnya</a>
                     </div>
                 </div>
             </div>
@@ -150,10 +150,10 @@
                 <div class="col-md-4 mb-3">
                     <h5>Menu</h5>
                     <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-white text-decoration-none">Beranda</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=teknologi">Teknologi</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=bisnis">Bisnis</a></li>
-                        <li><a class="text-white text-decoration-none" href="kategori.html?kategori=hoby">hoby</a></li>
+                        <li><a href="index.php" class="text-white text-decoration-none">Beranda</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=teknologi">Teknologi</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=bisnis">Bisnis</a></li>
+                        <li><a class="text-white text-decoration-none" href="kategori.php?kategori=hoby">hoby</a></li>
                     </ul>
                 </div>
 

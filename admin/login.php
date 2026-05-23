@@ -35,7 +35,7 @@
             >Ingat saya</label
           >
         </div>
-        <p>Belum punya akun? <a href="register.html">Daftar sekarang</a></p>
+        <p>Belum punya akun? <a href="register.php">Daftar sekarang</a></p>
         <button type="submit" class="btn btn-primary w-100">Login</button>
       </form>
     </div>
